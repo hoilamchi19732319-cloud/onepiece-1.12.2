@@ -8,7 +8,7 @@ jobs:
       - uses: actions/setup-java@v4
         with: { distribution: temurin, java-version: 8 }
       - run: |
-          unzip -q OnePieceMod-MDK.zip
+          unzip -q OnePieceMDK.zip
           cd OnePieceMDK
           chmod +x gradlew
           ./gradlew build --no-daemon
